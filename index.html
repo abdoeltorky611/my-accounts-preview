@@ -236,12 +236,13 @@ html[dir="rtl"] .ma-back { transform: scaleX(-1); display: inline-flex; }
     padding: 13px 15px;
     border-radius: var(--r-md);
     background: color-mix(in srgb, var(--primary) 9%, transparent);
-    border: 1px solid color-mix(in srgb, var(--primary) 30%, transparent);
+    border: 1px solid color-mix(in srgb, var(--primary) 48%, transparent);
     color: var(--ink);
     font-size: max(14.5px, .93em);
     line-height: 1.55;
 }
 .ma-webnote > svg { flex: 0 0 auto; margin-top: 2px; color: color-mix(in srgb, var(--primary) 78%, #140b3c); }
+html[data-mode="dark"] .ma-webnote { border-color: color-mix(in srgb, var(--primary) 57%, transparent); }
 html[data-mode="dark"] .ma-webnote > svg { color: var(--primary); }
 .ma-webnote > span { flex: 1 1 auto; min-width: 0; }
 .ma-webnote b { font-weight: 700; }
