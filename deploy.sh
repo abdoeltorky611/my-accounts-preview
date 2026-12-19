@@ -20,6 +20,8 @@ git add -A
 git -c user.email=agent@instinct.local -c user.name='Instinct Agent' \
     commit -qm "Preview: publish $(date -u +%Y-%m-%dT%H:%M:%SZ)" || echo "nothing to commit"
 git branch -M main
-GIT_SSH_COMMAND="ssh -i /downloads/.deploy/preview_key -o StrictHostKeyChecking=accept-new -o IdentitiesOnly=yes" \
+KEY="${PREVIEW_DEPLOY_KEY:-/downloads/.deploy/preview_deploy}"
+GIT_SSH_COMMAND="ssh -i $KEY -o StrictHostKeyChecking=accept-new -o UserKnownHostsFile=/downloads/.deploy/known_hosts -o IdentitiesOnly=yes" \
   git push git@github.com:abdoeltorky611/my-accounts-preview.git main
 echo "pushed; Pages rebuilds in about 30-60s"
+echo "sha256: $(sha256sum index.html | cut -d' ' -f1)"
