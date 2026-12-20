@@ -681,7 +681,7 @@ html[data-mode="dark"] .ma-webnote > svg { color: var(--primary); }
 .is-bigtype .ma-top-title, .is-bigtype .ma-top-sub { white-space: normal; overflow: visible; text-overflow: clip; line-height: 1.2 }
 .is-bigtype .ma-top-text { overflow: visible }
 .is-bigtype .ma-deck-foot { margin-top: 6px }
-body:has(.ma-app.is-bigtype) .ma-stack { top: auto; bottom: calc(var(--nav-h) + 8px + env(safe-area-inset-bottom)) }
+body:has(.ma-app.is-bigtype) .ma-stack { top: auto; bottom: calc(var(--nav-h) + 20px + env(safe-area-inset-bottom)) }
 .is-bigtype .ma-sec-iconname { font-size: 14px; line-height: 1.2 }
 .is-bigtype .ma-sec-iconcount { font-size: 11px }
 .is-bigtype .ma-row-title, .is-bigtype .ma-row-sub { white-space: normal; overflow: visible; text-overflow: clip; display: block; -webkit-line-clamp: unset }
@@ -1637,6 +1637,11 @@ body:has(.ma-app.is-bigtype) .ma-undo { padding: 4px 6px 4px 4px }
 .is-bigtype .ma-lock-forgot { font-size: 14px; margin-top: 6px }
 .is-bigtype .ma-key { font-size: 17px; min-height: 44px }
 .is-bigtype .ma-lock-badge { width: 42px; height: 42px }
+body:has(.ma-app.is-bigtype) .ma-deck-foot { position: relative; z-index: 70; background: var(--bg); border-radius: 14px; padding: 3px 10px; width: max-content; margin-inline: auto }
+.ma-stack { bottom: calc(var(--nav-h) + 20px + env(safe-area-inset-bottom)) }
+body:has(.ma-app.is-bigtype) .ma-stack { align-items: flex-end; padding-inline: 12px }
+body:has(.ma-app.is-bigtype) .ma-undo-btn span { display: none }
+body:has(.ma-app.is-bigtype) .ma-undo-btn::after { content: "رجّع"; font-size: 13px; font-weight: 700 }
 </style>
 </head>
 <body>
