@@ -1317,8 +1317,32 @@ html[data-mode="dark"] .ma-page { animation-name: ma-page-in-dark; }
 .ma-pick-foot .ma-pick-rgb { flex: 1 1 100%; order: 3; }
 .ma-pick-rgb { font-size: .84em; color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .ma-pick-chip { margin-inline-start: auto; width: 34px; height: 34px; border-radius: 10px; border: 1px solid var(--edge); }
-.ma-pick-actions { display: flex; gap: 8px; }
-.ma-pick-actions .ma-btn { flex: 1 1 0; justify-content: center; }
+.ma-pick-actions {
+    display: flex; gap: 8px; flex-wrap: wrap;
+    position: fixed; left: 50%; transform: translateX(-50%);
+    bottom: calc(10px + env(safe-area-inset-bottom));
+    width: min(calc(100vw - 34px), 526px);
+    z-index: 70;
+    margin: 0; padding: 8px;
+    border-radius: 18px;
+    background: var(--glass-strong, #fff);
+    backdrop-filter: blur(12px) saturate(1.2);
+    -webkit-backdrop-filter: blur(12px) saturate(1.2);
+    border: 1px solid var(--edge, rgba(0,0,0,.08));
+    box-shadow: 0 -6px 20px rgba(20, 12, 50, .12);
+}
+.ma-sheet-body:has(.ma-pick-actions) { padding-bottom: 92px; }
+.ma-pick-actions .ma-btn {
+    flex: 1 1 0; min-width: 0; padding: 9px 6px; justify-content: center; gap: 5px;
+    line-height: 1.15;
+}
+.ma-pick-actions .ma-btn span { min-width: 0; white-space: normal; overflow: visible; text-overflow: clip; text-align: center; }
+.ma-pick-actions .ma-btn svg { flex: 0 0 auto; }
+@media (max-width: 360px) {
+    .ma-pick-actions { gap: 5px; padding: 7px 6px; }
+    .ma-pick-actions .ma-btn { padding: 9px 3px; gap: 3px; font-size: .84em; }
+    .ma-pick-actions .ma-btn svg { width: 14px; height: 14px; }
+}
 
 /* ---------- folder-style section cards ---------- */
 
