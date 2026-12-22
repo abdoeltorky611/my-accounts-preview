@@ -843,12 +843,12 @@ html[dir="rtl"] .ma-toggle.is-on .ma-switch::after { transform: translateX(-18px
 .ma-face.is-compact .ma-face-title { font-size: .82em; }
 .ma-cchip { width: 38px; height: 28px; border-radius: 7px; background: linear-gradient(150deg, #e8c882, #b98f3f); display: flex; flex-direction: column; justify-content: center; gap: 3px; padding: 0 5px; }
 .ma-cchip span { height: 2px; background: rgba(0, 0, 0, .25); border-radius: 2px; }
-.ma-face-num { font-family: ui-monospace, monospace; font-size: 1.12em; letter-spacing: .1em; position: relative; display: flex; align-items: center; gap: 10px; }
+.ma-face-num { font-family: inherit; font-weight: 600; font-size: 1.12em; letter-spacing: .1em; position: relative; display: flex; align-items: center; gap: 10px; }
 .ma-face-digits { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; direction: ltr; unicode-bidi: isolate; }
 .ma-face-exp b, .ma-face-holder { direction: ltr; unicode-bidi: isolate; }
 .ma-face-eye { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: rgba(0, 0, 0, .18); color: inherit; border: 0; padding: 0; flex: 0 0 auto; touch-action: manipulation; }
 .ma-face-eye:active { transform: scale(.94); }
-.ma-face-exp { display: flex; align-items: baseline; gap: 6px; font-size: .66em; opacity: .92; margin-top: 2px; position: relative; }
+.ma-face-exp { display: flex; align-items: baseline; gap: 6px; font-size: .66em; opacity: .92; margin-top: 2px; position: relative; font-weight: 600; }
 .ma-face-exp-l { letter-spacing: .06em; }
 .ma-face.is-compact { padding: 10px 12px; }
 .ma-face.is-compact .ma-face-num { font-size: .54em; letter-spacing: 0; gap: 6px; }
@@ -912,7 +912,7 @@ html[dir="rtl"] .ma-toggle.is-on .ma-switch::after { transform: translateX(-18px
 .ma-detail:last-child { border-bottom: 0; }
 .ma-detail-label { font-size: .78em; color: var(--ink-2); }
 .ma-detail-value { display: flex; align-items: center; gap: 8px; font-weight: 600; overflow-wrap: anywhere; }
-.ma-detail-value.is-mono { font-family: ui-monospace, monospace; letter-spacing: .02em; }
+.ma-detail-value.is-mono { font-family: inherit; letter-spacing: .02em; }
 .ma-detail-long { white-space: pre-wrap; line-height: 1.6; overflow-wrap: anywhere; }
 .ma-reveal { color: var(--ink-2); display: inline-flex; padding: 4px; }
 
@@ -989,7 +989,7 @@ html[dir="rtl"] .ma-toggle.is-on .ma-switch::after { transform: translateX(-18px
 .ma-rowedit { width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center; background: transparent; border: 1px solid color-mix(in srgb, var(--ink) 14%, transparent); color: var(--ink-2); flex: 0 0 auto; }
 .ma-partchip { width: 26px; height: 26px; border-radius: 8px; flex: 0 0 auto; border: 1px solid rgba(0, 0, 0, .1); }
 .ma-partname { flex: 1 1 auto; min-width: 0; font-weight: 600; overflow: visible; text-overflow: clip; white-space: normal; overflow-wrap: break-word; line-height: 1.25; }
-.ma-partval { direction: ltr; unicode-bidi: isolate; font-size: .78em; color: var(--ink-3); font-family: ui-monospace, monospace; flex: 0 0 auto; }
+.ma-partval { direction: ltr; unicode-bidi: isolate; font-size: .78em; color: var(--ink-3); font-family: inherit; flex: 0 0 auto; }
 
 .ma-arrange-row { display: flex; align-items: center; gap: 7px; padding: 8px 2px; border-bottom: 1px solid color-mix(in srgb, var(--ink) 8%, transparent); min-width: 0; }
 .ma-arrange-row .ma-iconbtn { width: 28px; height: 28px; }
